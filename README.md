@@ -43,3 +43,6 @@ Go 1.26 or newer is required.
 make check
 make build-linux
 ```
+
+Install [pre-commit](https://pre-commit.com) and run `pre-commit install` once. It formats and lints each
+commit; `pre-commit run --all-files` checks the whole repository.
