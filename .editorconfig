@@ -13,5 +13,9 @@ indent_style = tab
 indent_style = space
 indent_size = 2
 
+[{*.sh,codboz-install}]
+indent_style = space
+indent_size = 2
+
 [*.md]
 trim_trailing_whitespace = false
